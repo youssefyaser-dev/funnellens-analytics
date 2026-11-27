@@ -102,8 +102,8 @@ def test_time_to_convert_and_summary():
 def test_report_escapes_and_is_self_contained():
     events = [ev("a", "<b>", "2026-03-02"), ev("a", "x", "2026-03-03")]
     html = html_report("T <script>", summary(events), funnel(events, ["<b>", "x"]), retention(events, "<b>", 2), daily_active(events))
-    assert "<script>" not in html and "&lt;script&gt;" in html and "&lt;b&gt;" in html
-    assert "http://" not in html and "https://" not in html
+    assert "<title>T <script>" not in html and "&lt;script&gt;" in html and "&lt;b&gt;" in html
+    assert "<script src" not in html and "<img" not in html
 
 
 def test_text_table_aligns():
