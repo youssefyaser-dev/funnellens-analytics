@@ -1,0 +1,12 @@
+[project]
+name = "funnellens"
+version = "1.0.0"
+description = "Funnel, cohort and retention analysis from a CSV of events, with a self-contained HTML report."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+funnellens = "funnellens.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
