@@ -2,7 +2,8 @@
 
 Funnel, cohort and retention analysis from a plain CSV of events. Pure Python standard library, no dependencies. Produces terminal tables, JSON, or a single self-contained HTML report.
 
-![Report](docs/screenshots/report.png)
+![Report, dark](docs/screenshots/report-dark.png)
+![Report, light](docs/screenshots/report-light.png)
 
 ## Input
 
